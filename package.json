@@ -1,6 +1,10 @@
 {
   "name": "3d-project",
   "homepage": "https://aishwaryakrishnaraj7-collab.github.io/3dcar-drivingtrack/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aishwaryakrishnaraj7-collab/3dcar-drivingtrack.git"
+  },
   "private": true,
   "version": "0.0.0",
   "type": "module",
