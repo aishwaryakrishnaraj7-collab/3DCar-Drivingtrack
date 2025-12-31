@@ -1,6 +1,6 @@
 {
   "name": "3d-project",
-  "homepage": "https://aishwaryakrishnaraj7-collab/3D-car-driving-track/",
+  "homepage": "https://aishwaryakrishnaraj7-collab/3dcar-driving-track/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy":"npm run build",
-    "deploy":"gh-pages-d dist"
+    "deploy":"gh-pages -d dist"
   },
   "dependencies": {
     "react": "^19.2.0",
