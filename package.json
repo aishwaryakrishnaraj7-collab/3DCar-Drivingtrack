@@ -1,11 +1,11 @@
 {
   "name": "3d-project",
-  "homepage": "https://aishwaryakrishnaraj7-collab/3dcar-driving-track/",
+  "homepage": "https://aishwaryakrishnaraj7-collab.github.io/3dcar-drivingtrack/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite", 
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
