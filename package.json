@@ -1,20 +1,15 @@
 {
   "name": "3d-project",
-  "homepage": "https://aishwaryakrishnaraj7-collab.github.io/3dcar-drivingtrack/",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/aishwaryakrishnaraj7-collab/3dcar-drivingtrack.git"
-  },
-  "private": true,
+  "homepage": "https://aishwaryakrishnaraj7-collab.github.io/3DCar-Drivingtrack/",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite", 
+    "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "predeploy":"npm run build",
-    "deploy":"gh-pages -d dist"
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^19.2.0",
